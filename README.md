@@ -187,7 +187,6 @@ Kueri satu partisi stabil pada kisaran 6–10 ms. Riwayat 138 hari paling lambat
 ## Keterbatasan
 
 - Dataset berasal dari satu bangunan rumah tinggal, tanpa ID perangkat fisik, tanpa kolom kualitas pengukuran, dan tanpa RSSI. Pelacakan kualitas data dipenuhi lewat kelengkapan harian (`n_points` dibanding 144 titik yang diharapkan) dan pemeriksaan nilai hilang.
-- Pengujian dilakukan pada satu node dengan RF=1 di perangkat Intel Core i3, sehingga hasil performa tidak dapat langsung digeneralisasi ke klaster produksi.
 - Partisi harian pada data berinterval 10 menit tergolong kecil. *Bucket* bulanan dan `TimeWindowCompactionStrategy` direkomendasikan untuk pengembangan lanjutan, tetapi belum diuji.
 - Replikasi produksi (`NetworkTopologyStrategy`, RF=3, `LOCAL_QUORUM`) tidak dapat diuji pada satu node.
 
