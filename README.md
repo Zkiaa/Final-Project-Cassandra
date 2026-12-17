@@ -189,7 +189,3 @@ Kueri satu partisi stabil pada kisaran 6–10 ms. Riwayat 138 hari paling lambat
 - Dataset berasal dari satu bangunan rumah tinggal, tanpa ID perangkat fisik, tanpa kolom kualitas pengukuran, dan tanpa RSSI. Pelacakan kualitas data dipenuhi lewat kelengkapan harian (`n_points` dibanding 144 titik yang diharapkan) dan pemeriksaan nilai hilang.
 - Partisi harian pada data berinterval 10 menit tergolong kecil. *Bucket* bulanan dan `TimeWindowCompactionStrategy` direkomendasikan untuk pengembangan lanjutan, tetapi belum diuji.
 - Replikasi produksi (`NetworkTopologyStrategy`, RF=3, `LOCAL_QUORUM`) tidak dapat diuji pada satu node.
-
-## Laporan
-
-Laporan lengkap (Bab 1–10) tersedia pada berkas `Laporan_Final_Project_Cassandra_Telemetri.docx`.
