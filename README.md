@@ -22,12 +22,12 @@ Sitasi:
 
 Catatan data: zona waktu tidak dinyatakan sumber, sehingga stempel waktu disimpan apa adanya dan diperlakukan sebagai UTC. Satuan asli dipertahankan tanpa konversi. Kolom `rv1` dan `rv2` adalah variabel acak bawaan dataset dan diberi label `metric_type = random`.
 
-## Prasyarat
+## Software
 
 - Ubuntu Linux (diuji pada Ubuntu)
 - Docker
 - Python 3 dengan `venv`
-- Ruang disk bebas minimal beberapa GB (Docker image dan data Cassandra)
+- Ruang disk untuk Docker image dan data Cassandra
 
 ## Struktur direktori
 
