@@ -162,7 +162,7 @@ Benchmark mengosongkan dan mengisi ulang tabel pada empat ukuran subset (1.000, 
 | Q4 Ringkasan harian kanal | `daily_summary_by_channel` | `channel_id` | `day DESC` |
 | Q5 Katalog kanal | `channel_meta` | `channel_id` | — |
 
-Strategi partisi: *time-bucketing* harian membatasi partisi riwayat maksimal 144 baris (24 jam × 6 titik/jam) dan partisi metrik maksimal 1.440 baris (10 kanal × 144). Tidak ada kueri yang memakai `ALLOW FILTERING`.
+*time-bucketing* harian membatasi partisi riwayat maksimal 144 baris (24 jam × 6 titik/jam) dan partisi metrik maksimal 1.440 baris (10 kanal × 144). Tidak ada kueri yang memakai `ALLOW FILTERING`.
 
 Tabel `latest_by_channel` ditulis dengan `USING TIMESTAMP <epoch_mikrodetik>` dari waktu kejadian sensor, sehingga data lama yang dimasukkan ulang tidak menimpa pembacaan terbaru.
 
