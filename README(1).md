@@ -44,7 +44,6 @@ Catatan data: zona waktu tidak dinyatakan sumber, sehingga stempel waktu disimpa
 
 ```
 telemetry-cassandra/
-├── README.md
 ├── requirements.txt
 ├── cql/
 │   ├── 01_keyspace.cql              # keyspace telemetry (RF=1)
