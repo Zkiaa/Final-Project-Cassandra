@@ -1,0 +1,15 @@
+import pandas as pd
+
+df = pd.read_csv("data/raw/energydata_complete.csv")
+print("Kolom:", list(df.columns))
+print("Baris:", len(df))
+df["date"] = pd.to_datetime(df["date"])
+print("Rentang:", df["date"].min(), "->", df["date"].max())
+print("Hari unik:", df["date"].dt.date.nunique())
+print("Duplikat timestamp:", df["date"].duplicated().sum())
+print("Selisih waktu:\n", df["date"].sort_values().diff().dropna().value_counts().head())
+nulls = df.isna().sum()
+print("Null:\n", nulls[nulls > 0])
+print(df.drop(columns="date").describe().T[["min", "max", "mean"]])
+pd_ = df.groupby(df["date"].dt.date).size()
+print("Hari != 144 baris:\n", pd_[pd_ != 144])

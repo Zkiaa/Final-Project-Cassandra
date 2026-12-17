@@ -1,0 +1,11 @@
+raw: 552580
+null: 0
+dup: 0
+kept: 552580
+csv_timestamps: 19735
+writes: 1661604
+write_s: 1635.7
+tmin: 2016-01-11 17:00:00
+tmax: 2016-05-27 18:00:00
+rows_per_s: 337.8
+writes_per_s: 1015.8

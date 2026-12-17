@@ -1,0 +1,9 @@
+PASS jumlah baris history == CSV CSV=552580
+PASS jumlah baris per-metrik == CSV 
+PASS ts awal T1 2016-01-11 17:00:00
+PASS ts akhir T1 2016-05-27 18:00:00
+PASS 30 sampel nilai cocok salah=0
+PASS latest_by_channel cocok untuk semua kanal salah=0
+PASS 20 ringkasan harian cocok salah=0
+
+HASIL AKHIR: SEMUA LULUS
