@@ -1,14 +1,7 @@
 # Cassandra Telemetri — Analitik Telemetri Berbasis Wide-Column Database
 
-**Oleh:** Zakkia Nur Rizqi Fauziah Rakhmadiana (3325600029)
+**Oleh:** Zakkia Nur Rizqi Fauziah Rakhmadiana (3325600029) </br>
 **Dosen pengampu:** Isbat Uzzin Nadhori, S.Kom., M.T.
-
-## Ringkasan
-
-- **Data:** 19.735 observasi (interval 10 menit, 2016-01-11 17:00 s.d. 2016-05-27 18:00) dari 28 kolom pengukuran, diubah dari format *wide* menjadi *long*: **552.580 baris**, tanpa data sintetis buatan sendiri.
-- **Kanal logis:** dataset tidak memiliki ID perangkat fisik, sehingga `channel_id` adalah nama kolom sumber (misalnya `T1`, `RH_1`, `Appliances`). Ini pemetaan analitis, bukan ID perangkat.
-- **Model data:** 5 tabel pada keyspace `telemetry` (4 tabel utama + `channel_meta`) ditambah 1 tabel eksperimen TTL.
-- **Validasi:** seluruh pemeriksaan jumlah baris, rentang waktu, sampel nilai, nilai terbaru, dan ringkasan harian berstatus PASS.
 
 ## Sumber data, sitasi, dan lisensi
 
